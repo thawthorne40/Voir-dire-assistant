@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#142c3c"><title>Voir Dire Assistant 2.0</title>
+<meta name="description" content="A focused workspace for recording voir dire responses and reviewing the jury panel.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="top"><div class="brand"><div class="mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M4 7h24M16 4v24M8 7 3 18h10L8 7Zm16 0-5 11h10L24 7ZM10 28h12" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><b>Voir Dire</b><span>Assistant 2.0</span></div></div><div class="session"><span id="sessionBadge" class="demo-badge">PRACTICE PANEL</span><strong id="sessionName">Sample civil trial</strong></div><div class="top-actions"><span class="save" id="saveStatus"><i></i> Saved on device</span><button class="topbtn" data-action="team">Team</button><button class="topbtn" data-action="settings" aria-label="Session settings"><svg viewBox="0 0 24 24"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Zm0-5v2m0 14v2m9-9h-2M5 12H3m15.36-6.36-1.42 1.42M7.06 16.94l-1.42 1.42m12.72 0-1.42-1.42M7.06 7.06 5.64 5.64"/></svg><span>Session</span></button></div></header><div id="livebar" hidden><span id="liveText" role="status"></span> <button class="mini" id="resolve" data-action="resolveTeam" hidden>Review</button></div>
+<div class="workspace">
+<nav class="nav" aria-label="Workspace">
+<button class="navitem active" data-view="question"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H9l-5 4V4Z"/><path d="M8 8h8m-8 4h5"/></svg>Questioning</button>
+<button class="navitem" data-view="review"><svg viewBox="0 0 24 24"><path d="M3 4v16h18M7 15l4-6 4 3 5-7"/></svg>Panel review <span id="navReview"></span></button>
+<button class="navitem" data-view="follow"><svg viewBox="0 0 24 24"><path d="M9 11l3 3 6-7M5 4h14v16H5z"/></svg>Follow-ups <span class="navcount" id="navFollow">0</span></button>
+<button class="navitem" data-view="strikes"><svg viewBox="0 0 24 24"><path d="M4 12h16M6 6l12 12"/></svg>Strikes</button>
+<button class="navitem" data-view="export"><svg viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M4 16v5h16v-5"/></svg>Export</button>
+</nav>
+<main id="main"></main>
+</div>
+<div id="overlay" class="overlay" hidden><section id="dialog" class="dialog" role="dialog" aria-modal="true" aria-label="Workspace dialog"></section></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="./app.js"></script>
+</body>
+</html>
